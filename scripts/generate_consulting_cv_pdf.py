@@ -285,7 +285,7 @@ def build_content() -> tuple[str, list[tuple[float, float, float, float, str]]]:
     pdf = Pdf()
     x = 44
     w = PAGE_W - 2 * x
-    y = PAGE_H - 43
+    y = PAGE_H - 33
 
     pdf.center_text(PAGE_W / 2, y, "Sai Sudharshan Ravi", size=20.5, font="F2", fill=NAVY)
     y -= 13.5
