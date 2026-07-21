@@ -285,7 +285,7 @@ def build_content() -> tuple[str, list[tuple[float, float, float, float, str]]]:
     pdf = Pdf()
     x = 44
     w = PAGE_W - 2 * x
-    y = PAGE_H - 33
+    y = PAGE_H - 43
 
     pdf.center_text(PAGE_W / 2, y, "Sai Sudharshan Ravi", size=20.5, font="F2", fill=NAVY)
     y -= 13.5
@@ -312,8 +312,8 @@ def build_content() -> tuple[str, list[tuple[float, float, float, float, str]]]:
         "PhD in Energy Systems",
         "2023 - Present",
         [
-            "Model data centers as energy prosumers across campus, urban and European net-zero systems, linking electricity demand, recoverable heat and workload flexibility.",
-            "Develop decision-support models in Python and AMPL using mixed-integer linear programming, techno-economic assessment and life cycle assessment.",
+            "Model data-center energy hubs across campus, urban and European net-zero systems.",
+            "Build MILP, techno-economic and life-cycle decision models in Python and AMPL.",
         ],
         x,
         w,
