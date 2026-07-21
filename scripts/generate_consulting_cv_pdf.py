@@ -294,7 +294,7 @@ def build_content() -> tuple[str, list[tuple[float, float, float, float, str]]]:
     pdf.center_text(
         PAGE_W / 2,
         y,
-        "EPFL PhD | KAUST GPA 4.0/4.0 | MIT-AU GPA 9.63/10 | 4+ publications | Indian patent",
+        "EPFL PhD Excellence Program | KAUST GPA 4.0/4.0 | MIT-AU GPA 9.63/10 | 4+ publications | Indian patent",
         size=8.6,
         font="F2",
         fill=MUTED,
@@ -438,6 +438,7 @@ def build_content() -> tuple[str, list[tuple[float, float, float, float, str]]]:
 
     y = section(pdf, y, "Leadership and Achievements", x, w)
     for item in [
+        "EPFL PhD Excellence Program student; completing leadership coaching, effective communication training and network-building with industry and institutions.",
         "Vice-President and Secretary, PolyValais / EPFL Valais Staff Association; organize campus events and initiatives reaching ~200 students, researchers and employees.",
         "Participated in BCG-mentored HackTheGlobe 2022 sustainability challenge, organized by BCG-affiliated professionals; developed a team app concept to reduce household food waste.",
         "Granted Indian patent for a smart remote-controlled fire-fighting hose, demonstrating initiative in engineering design and applied problem solving.",
