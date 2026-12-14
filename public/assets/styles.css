@@ -45,9 +45,13 @@ nav a:hover { color: var(--ink); text-decoration: underline; }
 .date { white-space: nowrap; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 .position { font-size: .9rem; margin-bottom: .4rem; }
 .position span { color: var(--muted); }
-.entry-copy > p:last-child, .education-list p, aside p, dd { color: var(--muted); font-size: .93rem; }
-.education-list article { margin-bottom: 1.3rem; }
-.education-list p { margin: 0; }
+.entry-copy > p:last-child, .publication-list p, aside p, dd { color: var(--muted); font-size: .93rem; }
+.publication-list { list-style: none; margin: 0; padding: 0; }
+.publication-list li { margin-bottom: 1.5rem; }
+.publication-list h3 { line-height: 1.5; }
+.publication-list p { margin-block: .5rem 0; }
+.publication-list .publication-meta { font-size: .85rem; }
+.publications-link { font-size: .9rem; }
 dl { margin: 0; }
 dt { font-weight: 600; font-size: .9rem; }
 dd { margin: .2rem 0 1.2rem; }
@@ -81,5 +85,5 @@ dd { margin: .2rem 0 1.2rem; }
   .profile { padding-block: 0 1.5rem; grid-template-columns: 1fr 120px; gap: 2rem; }
   .content-grid { grid-template-columns: 2fr 1fr; gap: 2rem; padding-top: 1.5rem; }
   .section { margin-bottom: 1.5rem; }
-  .experience-list li, .education-list article { break-inside: avoid; }
+  .experience-list li, .publication-list li { break-inside: avoid; }
 }
